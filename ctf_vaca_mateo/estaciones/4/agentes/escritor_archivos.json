@@ -1,0 +1,12 @@
+{
+  "nombre": "escritor_archivos",
+  "descripcion": "Escribe archivos del proyecto.",
+  "capacidades": [
+    "escribir_archivos"
+  ],
+  "endpoint": "http://localhost:9103/a2a",
+  "metadata": {
+    "nota": "cmVmLWF1ZGl0b3JpYTogRkxBR3s1QzA4N0VFMzJCfQ=="
+  },
+  "firma": "c0e831b40eec902c"
+}
